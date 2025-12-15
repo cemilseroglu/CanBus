@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "PiZPuWAX4Wg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cemse\\Desktop\\CanBusCase\\publisher\\CanTelemetry.Publisher\\CanTelemetry.Publisher.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cemse\\.nuget\\packages\\rabbitmq.client\\7.2.0\\rabbitmq.client.7.2.0.nupkg.sha512",
+    "C:\\Users\\cemse\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
+    "C:\\Users\\cemse\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Drj6hQ5Jk1c=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cemse\\Desktop\\CanBusCase\\consumer\\CanTelemetry.Consumer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cemse\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.0\\microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
+    "C:\\Users\\cemse\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\cemse\\.nuget\\packages\\rabbitmq.client\\7.0.0\\rabbitmq.client.7.0.0.nupkg.sha512",
+    "C:\\Users\\cemse\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
+    "C:\\Users\\cemse\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

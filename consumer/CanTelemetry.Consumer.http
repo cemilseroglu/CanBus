@@ -1,0 +1,6 @@
+@CanTelemetry.Consumer_HostAddress = http://localhost:5057
+
+GET {{CanTelemetry.Consumer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
